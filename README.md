@@ -40,3 +40,19 @@ Check out this article I wrote on Medium about ___["Mathematical programming �
 Check out this article I wrote on Medium about ___["Bayes’ rule with a simple and practical example"](https://towardsdatascience.com/bayes-rule-with-a-simple-and-practical-example-2bce3d0f4ad0)___
 
 Check out this article I wrote on Medium about ___["Statistical modeling with “Pomegranate” — fast and intuitive"](https://towardsdatascience.com/statistical-modeling-with-pomegranate-fast-and-intuitive-4d605d9c33a9)___
+
+
+## Reproducible notebook execution
+
+Use Python 3.12 or 3.13 in an isolated environment. From the repository root:
+
+```bash
+python -m pip install "torch==2.16.0" --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r requirements-dev.txt
+python -m pytest -q
+python scripts/run_notebooks.py --ci
+```
+
+Use `python -m notebook` for interactive exploration. GitHub Actions executes
+all notebooks in new kernels and uploads outputs as artifacts; checked-in
+notebooks intentionally have no stale execution outputs. See MODERNIZATION_REPORT.md.

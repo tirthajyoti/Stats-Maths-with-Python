@@ -99,3 +99,11 @@ ENV/
 
 # mypy
 .mypy_cache/
+
+# Notebook CI artifacts
+artifacts/
+.pytest_cache/
+
+# Optional local teaching data (not distributed)
+Datasets/*.csv
+Datasets/*.xls

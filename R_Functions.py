@@ -8,7 +8,7 @@ Goal of this library is to provide simple Python sub-routines mimicing R-style s
 """
 
 #============================
-Basic Descriptive Statistics
+# Basic Descriptive Statistics
 #============================
 
 def mean(array):
@@ -53,7 +53,7 @@ def cov(x,y=None):
     """
     import numpy as np
     array1=np.array(x)
-    if y!=None:
+    if y is not None:
         array2=np.array(y)
         if array1.shape!=array2.shape:
             print("Error: incompatible dimensions")
@@ -61,7 +61,7 @@ def cov(x,y=None):
         covmat=np.cov(array1,array2)
         result=covmat[0][1]
     elif len(array1.shape)==1:
-        result=float(np.cov(array1))
+        result=np.cov(array1).item()
     else:
         result=np.cov(array1)
     return result        
