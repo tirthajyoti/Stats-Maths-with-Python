@@ -1,0 +1,22 @@
+# Core notebook environment: Python 3.11 or 3.12.
+# For the Deep_Distributions and legacy Pomegranate examples, see the separate
+# requirements-deep-distributions.txt and requirements-pomegranate-legacy.txt.
+# Historical notebooks may still need API updates (e.g. sklearn.datasets.samples_generator).
+notebook
+ipykernel
+ipython
+ipywidgets
+numpy
+scipy
+pandas
+matplotlib
+matplotlib-venn
+seaborn
+scikit-learn
+statsmodels
+mpmath
+distfit
+pulp
+tabulate
+tqdm
+xlrd

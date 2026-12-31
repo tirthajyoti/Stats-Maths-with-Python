@@ -1,0 +1,11 @@
+# Historical Pomegranate.ipynb uses NormalDistribution, GeneralMixtureModel,
+# and HiddenMarkovModel from the pre-1.0 API. Use an isolated Python 3.9 environment.
+# This is an archival dependency set, not a maintained or security-audited environment.
+# A historical Linux wheel was selected; other platforms may require a source build.
+notebook
+ipykernel
+numpy<1.24
+pandas<2
+matplotlib
+pomegranate==0.14.6
+tabulate
