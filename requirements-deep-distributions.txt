@@ -1,11 +1,2 @@
-# Separate Python 3.10/3.11 environment for Deep_Distributions.
-# Legacy Keras 2 imports (e.g. keras.utils.np_utils); not an upgrade to Keras 3.
-notebook
-ipykernel
-numpy>=1.22,<1.24
-pandas<2
-matplotlib
-scikit-learn<1.4
-tensorflow==2.12.1
-keras==2.12.0
-seaborn
+# Deprecated separate manifest: modern notebook shares the root environment.
+-r requirements.txt

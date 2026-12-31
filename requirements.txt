@@ -1,22 +1,22 @@
-# Core notebook environment: Python 3.11 or 3.12.
-# For the Deep_Distributions and legacy Pomegranate examples, see the separate
-# requirements-deep-distributions.txt and requirements-pomegranate-legacy.txt.
-# Historical notebooks may still need API updates (e.g. sklearn.datasets.samples_generator).
-notebook
-ipykernel
-ipython
-ipywidgets
-numpy
-scipy
-pandas
-matplotlib
-matplotlib-venn
-seaborn
-scikit-learn
-statsmodels
-mpmath
-distfit
-pulp
-tabulate
-tqdm
-xlrd
+# Current Python 3.12 / 3.13. Install a compatible CPU torch wheel first on Linux.
+notebook>=7,<8
+ipykernel>=6.29,<8
+ipython>=8,<10
+ipywidgets>=8,<9
+numpy>=2.2,<3
+scipy>=1.15,<2
+pandas>=2.2,<4
+matplotlib>=3.9,<4
+matplotlib-venn>=1.1,<2
+seaborn>=0.13,<0.14
+scikit-learn>=1.6,<2
+statsmodels>=0.15,<0.16
+mpmath>=1.3,<1.4
+distfit>=2,<3
+pulp>=4.4,<5
+highspy>=1.10,<2
+tabulate>=0.9,<1
+tqdm>=4,<5
+keras>=3.16,<4
+torch>=2.16,<2.17
+pomegranate>=1.1,<2
