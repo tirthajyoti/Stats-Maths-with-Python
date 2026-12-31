@@ -7,5 +7,5 @@ pandas<2
 matplotlib
 scikit-learn<1.4
 tensorflow==2.12.1
-keras==2.12.0
+keras==3.15.0
 seaborn
